@@ -1,7 +1,7 @@
 "use client";
 import Spinner from "@/components/reuseable/Spinner";
 import Filter from "@/components/reuseable/Filter";
-import { products } from "@/services/api";
+import { products } from "@/services/products";
 import React, { useCallback, useEffect, useState, useMemo } from "react";
 import Card from "./Card";
 import { PackageX } from "lucide-react";

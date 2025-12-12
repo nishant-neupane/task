@@ -1,6 +1,6 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import { getCategories } from "@/services/api";
+import { getCategories } from "@/services/products";
 import { Search, X } from "lucide-react";
 
 const Filter = ({ onFilterChange, activeFilters }) => {

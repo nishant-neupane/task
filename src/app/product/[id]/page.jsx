@@ -1,7 +1,7 @@
 "use client";
 import Spinner from "@/components/reuseable/Spinner";
 import Toast from "@/components/reuseable/Toast";
-import { individualProduct } from "@/services/api";
+import { individualProduct } from "@/services/products";
 import { useCart } from "@/context/CartContext";
 import { ChevronLeft, Star, Package, Tag } from "lucide-react";
 import Image from "next/image";
